@@ -15,7 +15,7 @@ Things that have recently fascinated me.
 - ||REDACTED||
 
 #### Random writings
-TBD
+- [California, December 2026](https://janpro.dev/california-2026/)
 
 ---
 JanPro 2025
